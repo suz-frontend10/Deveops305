@@ -1,0 +1,37 @@
+{
+  "rows": 5572,
+  "columns": [
+    "Category",
+    "Message"
+  ],
+  "class_counts": {
+    "ham": 4825,
+    "spam": 747
+  },
+  "missing": {
+    "label": 0,
+    "message": 0
+  },
+  "blank_messages": 0,
+  "exact_duplicate_rows": 415,
+  "replacement_character_messages": 0,
+  "non_ascii_messages": 480,
+  "character_lengths": {
+    "count": 5572.0,
+    "mean": 80.36898779612348,
+    "std": 59.92694553478653,
+    "min": 2.0,
+    "25%": 35.75,
+    "50%": 61.0,
+    "75%": 122.0,
+    "max": 910.0
+  },
+  "normalized_duplicates_removed": 416,
+  "empty_after_preprocessing": 2,
+  "additional_processed_duplicates_removed": 29,
+  "final_rows": 5125,
+  "final_class_counts": {
+    "0": 4498,
+    "1": 627
+  }
+}

@@ -1,0 +1,12 @@
+test_batch_and_export (test_project.ProjectTests.test_batch_and_export) ... ok
+test_batch_limits (test_project.ProjectTests.test_batch_limits) ... ok
+test_disjoint_splits (test_project.ProjectTests.test_disjoint_splits) ... ok
+test_saved_artifacts_reproduce_test_results (test_project.ProjectTests.test_saved_artifacts_reproduce_test_results) ... ok
+test_streamlit_flow (test_project.ProjectTests.test_streamlit_flow) ... 2026-10-24 13:30:03.179 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_unsupported_input (test_project.ProjectTests.test_unsupported_input) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.613s
+
+OK
