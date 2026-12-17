@@ -4,6 +4,13 @@
 
 A modular Jupyter project with a spacious lime-green, black and white Streamlit interface, retrained on the supplied two-column dataset. The executed notebook and trained artifacts are included: you can launch the UI without retraining.
 
+## Project Features
+
+- **Single-message and CLI inference (`predict.py`, `preprocessing.py`)**: Normalizes text with Unicode NFKC, replaces URLs (`urltoken`) and currency symbols (`moneytoken`), applies Porter stemming, and classifies messages via a TF-IDF vectorizer and calibrated class-weighted SVM (`SPAM`, `NOT SPAM`, or `UNABLE TO CLASSIFY` when no known vocabulary matches) with confidence estimates.
+- **Batch CSV inspection and safe export (`batch.py`)**: Validates UTF-8 CSV uploads (up to 5 MB, 1–5,000 rows, and 10,000 characters per message) and sanitizes spreadsheet formula prefixes on CSV export.
+- **Streamlit web interface (`app.py`, `styles.css`)**: Offers two focused workflows—*Check a message* (with recent check history) and *Batch inspection*—running offline with pre-trained artifacts.
+- **Reproducible training and verification (`spam.ipynb`, `run_notebook.py`, `test_project.py`)**: Includes the executed training notebook, evaluation outputs in `reports/`, and six end-to-end integration tests.
+
 ## Quick start (Windows PowerShell)
 
 Install Python **3.12**. Extract the ZIP, open a terminal inside `spam_detection_system`, then run:
